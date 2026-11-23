@@ -28,13 +28,7 @@
       "source": "/dev",
       "target": "/dev",
       "type": "bind"
-    },
-    "source=/var/home/dozon/Documents/esp32/.codex/config.toml,target=/tmp/codex-host-config.toml,type=bind,readonly"
-  ],
-  "onCreateCommand": [
-    "/bin/sh",
-    "-c",
-    "install -d -m 0700 \"$HOME/.codex\" && install -m 0600 /tmp/codex-host-config.toml \"$HOME/.codex/config.toml\""
+    }
   ],
   "customizations": {
     "vscode": {
@@ -48,7 +42,7 @@
         "idf.currentSetup": "/opt/esp/idf",
         "idf.port": "detect",
         "idf.openOcdConfigs": ["board/esp32s3-builtin.cfg"],
-        "C_Cpp.default.compileCommands": "${workspaceFolder}/build/compile_commands.json"
+        "C_Cpp.default.compileCommands": "${workspaceFolder}/build/default/compile_commands.json"
       }
     }
   }
