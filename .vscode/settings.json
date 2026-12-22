@@ -15,6 +15,6 @@
     "clangd.arguments": [
       "--background-index",
       "--query-driver=**",
-      "--compile-commands-dir=/workspaces/0-heaterAndMeasure/build/default"
+      "--compile-commands-dir=${workspaceFolder}/build/default"
     ]
 }
